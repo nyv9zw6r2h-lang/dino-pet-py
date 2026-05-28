@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "creado": "2026-05-21T18:13:46.625398",
+  "ultima_sesion": "2026-05-21T18:21:40.487070",
+  "dino": {
+    "nombre": "Sol",
+    "personalidad": "Jugueton",
+    "huevo_id": "alba",
+    "stats": {
+      "hambre": 99.0,
+      "alegria": 36.0,
+      "energia": 21.60000000000024,
+      "confianza": 9.400000000000041
+    }
+  },
+  "wallet": {
+    "monedas": 50,
+    "monedas_totales": 50,
+    "ultimo_ingreso": "2026-05-21T18:14:28.464505",
+    "racha_dias": 1,
+    "checksum": "cececc7458212192"
+  }
+}
